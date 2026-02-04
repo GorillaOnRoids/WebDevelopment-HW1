@@ -1,0 +1,20 @@
+.profile-card {
+  border: 2px solid #646cff;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  margin: 20px;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+button {
+  background-color: #4d338a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
